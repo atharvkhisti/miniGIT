@@ -1,0 +1,15 @@
+# .NET Build Output
+bin/
+obj/
+
+# Visual Studio / IDE metadata
+.vs/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+
+# MiniGit's local tracking directory (so it doesn't track itself on GitHub)
+.minigit/
+notes.txt
+test.txt
